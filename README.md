@@ -1,6 +1,6 @@
 # 📊 Sales & Business Performance Analytics
 
-An end-to-end data analytics project focused on analyzing sales performance, revenue trends, profitability, product categories, and regional business performance using Python, SQL, and Power BI.
+End-to-end sales analytics project using Python, MySQL, and Power BI to transform raw transactional data into actionable insights through data cleaning, SQL analysis, KPI tracking, and interactive dashboards.
 
 ## 📌 Project Overview
 
