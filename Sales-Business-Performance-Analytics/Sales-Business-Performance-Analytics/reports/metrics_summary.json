@@ -1,0 +1,241 @@
+{
+  "revenue": 417397871.14,
+  "profit": 74482783.85,
+  "orders": 19520,
+  "aov": 21383.087660860656,
+  "margin_pct": 17.844552883456757,
+  "quantity": 193739,
+  "return_rate_pct": 6.517887074373832,
+  "cancel_rate_pct": 3.9512419503219873,
+  "active_customers": 1639,
+  "returned_revenue": 37246893.69,
+  "cancelled_revenue": 21500737.02,
+  "returned_orders": 1361,
+  "cancelled_orders": 859,
+  "dec_2024_rev": 19126112.73,
+  "dec_2024_mom": 7.07796080464298,
+  "best_month": "2024-12-01",
+  "worst_month": "2022-07-01",
+  "best_month_rev": 19126112.73,
+  "worst_month_rev": 6479019.71,
+  "q4_share_by_year": {
+    "2022": 34.113743343780115,
+    "2023": 35.44551904806513,
+    "2024": 33.15452793571815
+  },
+  "q4_avg_discount_pct": 9.379267363755973,
+  "other_avg_discount_pct": 7.701335491703764,
+  "q4_margin_pct": 17.132596819845677,
+  "other_margin_pct": 18.21414336392995,
+  "jan_drop_pct": [
+    -37.68034158567025,
+    -28.806075222203006
+  ],
+  "n_products": 102,
+  "n_loss_products": 14,
+  "loss_products_revenue": 42670854.57,
+  "loss_products_loss": -1672267.34,
+  "n_products_80": 47,
+  "hi_disc_lines": 3281,
+  "hi_disc_share_lines": 7.882850415645572,
+  "hi_disc_revenue": 40257571.22,
+  "hi_disc_profit": -5249672.970000001,
+  "hi_disc_margin": -13.040212836764375,
+  "lo_disc_margin": 21.1413250816508,
+  "no_disc_margin": 25.413268350060914,
+  "profit_foregone_hi": 6606192.619999999,
+  "corr_discount_margin_lines": -0.6984148670927988,
+  "beyond_be_lines": 1587,
+  "beyond_be_profit": -6641672.71,
+  "beyond_be_profitable_share": 4.28481411468179,
+  "vol_uplift_avg_pct": 26.743714262905293,
+  "vol_uplift_min_pct": 20.296112750939987,
+  "vol_uplift_max_pct": 37.77292576419213,
+  "vol_uplift_n_subs": 8,
+  "repeat_pct": 85.23489932885906,
+  "repeat_customers": 1397,
+  "repeat_rev_share": 98.79265099837806,
+  "orders_per_customer": 11.909701037217816,
+  "top20_share": 64.21162931377377,
+  "top_customer_share": 0.888558240575218,
+  "inactive90_customers": 535,
+  "inactive90_history_rev": 68030512.33,
+  "inactive90_valuable": 158,
+  "inactive90_valuable_rev": 47546947.0,
+  "last_order_date": "2024-12-31",
+  "customers_total": 2000,
+  "customers_never_bought": 361,
+  "core_tech_orders": 2445,
+  "accessory_attach_pct": 24.25357873210634,
+  "accessory_margin_pct": 40.9576819066619,
+  "yearly": {
+    "2022": {
+      "revenue": 112402114.05,
+      "profit": 20476343.14,
+      "orders": 5320.0,
+      "margin_pct": 18.217044504066426,
+      "aov": 21128.21692669173,
+      "rev_yoy": NaN,
+      "profit_yoy": NaN
+    },
+    "2023": {
+      "revenue": 138386597.65,
+      "profit": 24671766.5,
+      "orders": 6530.0,
+      "margin_pct": 17.828147319871622,
+      "aov": 21192.434555895867,
+      "rev_yoy": 23.11743317251247,
+      "profit_yoy": 20.48912411418009
+    },
+    "2024": {
+      "revenue": 166609159.44,
+      "profit": 29334674.21,
+      "orders": 7670.0,
+      "margin_pct": 17.606879662918008,
+      "aov": 21722.185063885267,
+      "rev_yoy": 20.39399932454369,
+      "profit_yoy": 18.899772377466363
+    }
+  },
+  "category": {
+    "Technology": {
+      "revenue": 263892447.92,
+      "profit": 44302269.13,
+      "units": 26019.0,
+      "avg_discount": 0.07372728185560799,
+      "margin_pct": 16.788001884552,
+      "rev_share": 63.22323762678882,
+      "profit_share": 59.47987822154959
+    },
+    "Furniture": {
+      "revenue": 106833989.22,
+      "profit": 11166858.84,
+      "units": 18417.0,
+      "avg_discount": 0.15802761627906978,
+      "margin_pct": 10.45253380645033,
+      "rev_share": 25.595240562251615,
+      "profit_share": 14.992536882736292
+    },
+    "Office Supplies": {
+      "revenue": 46671434.0,
+      "profit": 19013655.88,
+      "units": 149303.0,
+      "avg_discount": 0.06562078844369124,
+      "margin_pct": 40.73938649495964,
+      "rev_share": 11.181521810959566,
+      "profit_share": 25.527584895714128
+    }
+  },
+  "region": {
+    "West": {
+      "revenue": 125784897.28,
+      "profit": 23174286.7,
+      "customers": 486.0,
+      "orders": 5720.0,
+      "avg_discount": 0.0777323082010582,
+      "margin_pct": 18.423743391397394,
+      "rev_share": 30.135490853476423,
+      "rev_per_customer": 258816.66106995885,
+      "growth_2024": 12.840032065705408
+    },
+    "South": {
+      "revenue": 114586501.62,
+      "profit": 20710701.71,
+      "customers": 421.0,
+      "orders": 5314.0,
+      "avg_discount": 0.07961272598369373,
+      "margin_pct": 18.074294456324637,
+      "rev_share": 27.452584103277896,
+      "rev_per_customer": 272176.9634679335,
+      "growth_2024": 17.891529128153216
+    },
+    "North": {
+      "revenue": 102659141.01,
+      "profit": 18300778.87,
+      "customers": 419.0,
+      "orders": 4706.0,
+      "avg_discount": 0.07880440170516506,
+      "margin_pct": 17.82674069736988,
+      "rev_share": 24.59503224815609,
+      "rev_per_customer": 245009.88307875895,
+      "growth_2024": 31.661526196294364
+    },
+    "East": {
+      "revenue": 49327176.95,
+      "profit": 8513134.51,
+      "customers": 191.0,
+      "orders": 2465.0,
+      "avg_discount": 0.09188484621155289,
+      "margin_pct": 17.25850745245213,
+      "rev_share": 11.81778354912958,
+      "rev_per_customer": 258257.4709424084,
+      "growth_2024": 19.343500338839714
+    },
+    "Central": {
+      "revenue": 25040154.28,
+      "profit": 3783882.06,
+      "customers": 122.0,
+      "orders": 1315.0,
+      "avg_discount": 0.11488841657810839,
+      "margin_pct": 15.111256974252157,
+      "rev_share": 5.999109245960013,
+      "rev_per_customer": 205247.1662295082,
+      "growth_2024": 30.39474835372036
+    }
+  },
+  "segment": {
+    "Corporate": {
+      "revenue": 203853565.43,
+      "profit": 36090702.72,
+      "orders": 6225.0,
+      "customers": 495.0,
+      "avg_discount": 0.08234331797235023,
+      "margin_pct": 17.70422932945608,
+      "rev_share": 48.839148334234125,
+      "aov": 32747.560711646587,
+      "orders_per_customer": 12.575757575757576
+    },
+    "Consumer": {
+      "revenue": 163312244.76,
+      "profit": 29169731.5,
+      "orders": 10244.0,
+      "customers": 868.0,
+      "avg_discount": 0.08393276414087514,
+      "margin_pct": 17.861325427782333,
+      "rev_share": 39.12627640240724,
+      "aov": 15942.23396720031,
+      "orders_per_customer": 11.80184331797235
+    },
+    "Home Office": {
+      "revenue": 50232060.95,
+      "profit": 9222349.63,
+      "orders": 3051.0,
+      "customers": 276.0,
+      "avg_discount": 0.08065555957986237,
+      "margin_pct": 18.359488851512076,
+      "rev_share": 12.034575263358638,
+      "aov": 16464.130104883647,
+      "orders_per_customer": 11.054347826086957
+    }
+  },
+  "scenario": [
+    {
+      "units_retained_on_affected_lines": "100%",
+      "total_profit": 83780374.32599999,
+      "profit_change": 9297590.475999996,
+      "total_margin_pct": 19.634700122823723
+    },
+    {
+      "units_retained_on_affected_lines": "75%",
+      "total_profit": 82768394.9495,
+      "profit_change": 8285611.0995000005,
+      "total_margin_pct": 19.977567513302983
+    },
+    {
+      "units_retained_on_affected_lines": "50%",
+      "total_profit": 81756415.573,
+      "profit_change": 7273631.723000005,
+      "total_margin_pct": 20.341572118358293
+    }
+  ]
+}

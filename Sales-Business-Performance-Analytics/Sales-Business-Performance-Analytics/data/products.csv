@@ -1,0 +1,106 @@
+product_id,product_name,category,sub_category,unit_cost,list_price
+P0031,Sigma Monitor 178,Technology,Monitors,6369.81,8940.0
+P0066,Prime Furnishing Set 378,Furniture,Furnishings,1871.16,3700.0
+P0065,Vertex Furnishing Set 638,Furniture,Furnishings,1972.94,3690.0
+P0054,Prime Bookcase 845,Furniture,Bookcases,3846.84,4250.0
+P0046,Titan Table 525,Furniture,Tables,3984.59,5240.0
+P0095,Core Art Set 191,Office Supplies,Art,199.07,390.0
+P0063,Nova Furnishing Set 210,Furniture,Furnishings,1302.57,2630.0
+P0048,Vista Table 494,Furniture,,10677.55,13630.0
+P0011,Echo Laptop 702,Technology,Laptops,33152.41,41080.0
+P0001,Orion Phone 933,Technology,Phones,8393.52,10050.0
+P0019,Atlas Accessory Kit 373,Technology,Accessories,381.78,660.0
+P0032,Vertex Monitor 964,Technology,Monitors,8267.04,11370.0
+P0090,Vista Storage Box 147,Office Supplies,Storage,1648.73,2620.0
+P0097,Summit Art Set 189,Office Supplies,Art,555.55,1070.0
+P0078,Pulse Binder 198,Office Supplies,Binders,59.64,106.0
+P0005,Prime Phone 667,TECHNOLOGY,Phones,36128.07,43260.0
+P0081,Core Binder 880,Office Supplies,Binders,137.03,270.0
+P0034,Atlas Monitor 971,Technology,,10975.93,14350.0
+P0013,Apex Laptop 380,Technology,Laptops,41473.93,52290.0
+P0027,Vertex Accessory Kit 250,Technology,Accessories,1494.55,2630.0
+P0100,Sigma Label Roll 870,Office Supplies,Labels,-132.27,290.0
+P0056,Pulse Bookcase 361,Furniture,Bookcases,4963.55,5790.0
+P0023,Vista Accessory Kit 352,Technology,Accessories,1016.18,1980.0
+P0077,Pulse Binder 805,Office Supplies,Binders,48.65,99.0
+P0045,Echo Chair 631,Furniture,Chairs,13524.73,20340.0
+P0073,Orion Paper Pack 539,Office Supplies,Paper,146.07,300.0
+P0016,Pulse Laptop 225,Technology,Laptops,55028.51,62900.0
+P0043,Atlas Chair 253,Furniture,Chairs,10073.29,14980.0
+P0041,Zenith Chair 396,Furniture,Chairs,6109.76,7890.0
+P0010,Summit Phone 714,TECHNOLOGY,Phones,69272.65,84840.0
+P0086,Core Storage Box 927,OFFICE SUPPLIES,Storage,-421.03,690.0
+P0012,Orion Laptop 848,Technology,Laptops,38442.07,44200.0
+P0068,Atlas Paper Pack 622,OFFICE SUPPLIES,Paper,48.03,103.0
+P0079,Prime Binder 816,Office Supplies,,96.88,186.0
+P0029,Summit Accessory Kit 515,Technology,Accessories,1682.26,3350.0
+P0080,Vertex Binder 577,Office Supplies,Binders,111.39,240.0
+P0006,Summit Phone 418,Technology,Phones,40018.65,50490.0
+P0063,Nova Furnishing Set 210,Furniture,Furnishings,1302.57,2630.0
+P0057,Core Bookcase 330,FURNITURE,Bookcases,7950.19,9770.0
+P0040,Atlas Chair 137,Furniture,,4173.96,5740.0
+P0036,Summit Monitor 344,Technology,Monitors,15944.81,21470.0
+P0017,Atlas Laptop 106,Technology,Laptops,75980.26,87620.0
+P0067,Vertex Furnishing Set 973,Furniture,Furnishings,2815.33,4890.0
+P0035,Prime Monitor 744,Technology,Monitors,14778.96,19300.0
+P0008,Atlas Phone 274,Technology,Phones,41977.32,53620.0
+P0044,Sigma Chair 622,Furniture,Chairs,12600.19,18450.0
+P0069,Vista Paper Pack 822,Office Supplies,Paper,60.9,131.0
+P0070,Apex Paper Pack 764,Office Supplies,Paper,71.91,134.0
+P0028,Apex Accessory Kit 180,Technology,Accessories,1542.18,2880.0
+P0020,Vertex Accessory Kit 492,Technology,Accessories,380.6,710.0
+P0085,Vertex Storage Box 378,Office Supplies,Storage,351.47,510.0
+P0026,Aura Accessory Kit 465,TECHNOLOGY,Accessories,1391.56,2420.0
+P0074,Vertex Paper Pack 959,Office Supplies,Paper,156.46,300.0
+P0050,Titan Table 226,Furniture,Tables,11183.13,13870.0
+P0014,Aura Laptop 823,Technology,,44939.22,55250.0
+P0025,Titan Accessory Kit 804,Technology,Accessories,1092.47,2050.0
+P0004,Core Phone 157,Technology,Phones,19391.05,23800.0
+P0018,Atlas Laptop 697,Technology,Laptops,98176.9,115290.0
+P0039,Pulse Chair 175,Furniture,Chairs,3275.06,4610.0
+P0009,Lumen Phone 139,Technology,Phones,52497.01,63920.0
+P0082,Prime Binder 470,Office Supplies,Binders,185.15,290.0
+P0007,Lumen Phone 902,Technology,Phones,44210.8,52080.0
+P0068,Atlas Paper Pack 622,OFFICE SUPPLIES,Paper,48.03,103.0
+P0037,Pulse Chair 488,Furniture,Chairs,2571.66,3680.0
+P0092,Zenith Art Set 324,Office Supplies,Art,55.56,112.0
+P0084,Vertex Storage Box 231,Office Supplies,Storage,-284.48,470.0
+P0055,Sigma Bookcase 385,Furniture,Bookcases,4062.85,4760.0
+P0051,Vertex Table 197,Furniture,Tables,19313.29,25460.0
+P0071,Aura Paper Pack 211,Office Supplies,Paper,68.67,137.0
+P0047,Sigma Table 398,Furniture,Tables,4815.61,5940.0
+P0101,Atlas Label Roll 446,Office Supplies,Labels,115.5,330.0
+P0062,Nova Furnishing Set 942,Furniture,Furnishings,1371.03,2460.0
+P0102,Zenith Label Roll 339,Office Supplies,Labels,173.68,380.0
+P0098,Echo Label Roll 800,Office Supplies,Labels,113.02,250.0
+P0042,Pulse Chair 192,Furniture,Chairs,7518.97,10240.0
+P0059,Prime Bookcase 491,Furniture,Bookcases,14007.46,17470.0
+P0049,Vertex Table 842,Furniture,Tables,-10930.51,13760.0
+P0091,Titan Storage Box 711,Office Supplies,Storage,1884.64,2950.0
+P0058,Orion Bookcase 247,Furniture,Bookcases,10938.68,13780.0
+P0076,Summit Binder 823,Office Supplies,Binders,43.33,84.0
+P0033,Lumen Monitor 729,Technology,Monitors,10284.2,12920.0
+P0099,Vista Label Roll 581,Office Supplies,Labels,-120.38,270.0
+P0060,Aura Furnishing Set 435,Furniture,Furnishings,389.5,730.0
+P0064,Core Furnishing Set 237,Furniture,Furnishings,2277.72,3680.0
+P0089,Summit Storage Box 149,Office Supplies,Storage,1361.35,2230.0
+P0038,Orion Chair 625,Furniture,Chairs,3143.01,4360.0
+P0030,Core Accessory Kit 550,Technology,Accessories,1848.66,3480.0
+P0094,Nova Art Set 435,Office Supplies,Art,136.15,290.0
+P0002,Aura Phone 839,Technology,Phones,-8756.82,10910.0
+P0053,Summit Table 753,Furniture,Tables,29772.05,36700.0
+P0022,Nova Accessory Kit 310,TECHNOLOGY,Accessories,803.35,1610.0
+P0003,Lumen Phone 304,Technology,Phones,18944.73,23140.0
+P0024,Aura Accessory Kit 695,Technology,Accessories,1133.62,2040.0
+P0088,Lumen Storage Box 203,Office Supplies,Storage,700.7,1140.0
+P0096,Apex Art Set 146,Office Supplies,Art,547.65,1000.0
+P0075,Sigma Paper Pack 931,Office Supplies,Paper,217.28,440.0
+P0087,Orion Storage Box 355,Office Supplies,Storage,452.55,710.0
+P0083,Apex Binder 686,Office Supplies,Binders,288.36,560.0
+P0021,Prime Accessory Kit 467,Technology,Accessories,911.54,1560.0
+P0061,Summit Furnishing Set 771,Furniture,Furnishings,731.62,1290.0
+P0072,Apex Paper Pack 457,Office Supplies,Paper,86.24,166.0
+P0015,Core Laptop 359,Technology,Laptops,52724.14,62420.0
+P0093,Sigma Art Set 474,OFFICE SUPPLIES,Art,135.1,240.0
+P0052,Apex Table 352,Furniture,Tables,27436.25,35150.0
+P0031,Sigma Monitor 178,Technology,Monitors,6369.81,8940.0
