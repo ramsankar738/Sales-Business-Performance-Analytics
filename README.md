@@ -103,12 +103,28 @@ SQL was used to analyze:
 
 ## 📷 Dashboard Preview
 
-Dashboard screenshots will be added here.
+## 📷 Dashboard Preview
 
+### Sales Overview
+![Sales Dashboard](images/dashboard_screenshots/sales_trend.png)
+
+### Monthly Sales Trend
+![Monthly Sales](images/dashboard_screenshots/monthly.png)
+
+### Category Analysis
+![Category Analysis](images/dashboard_screenshots/category_analysis.png)
+
+### Regional Analysis
+![Regional Analysis](images/dashboard_screenshots/regional_analysis.png)
 ## 🎯 Business Objective
 
-To convert raw transactional data into actionable insights that help businesses monitor performance, identify growth opportunities, and make better strategic decisions.
+## 🔍 Key Business Insights
 
+- Generated total revenue of ₹417.40M with a total profit of ₹84.36M.
+- Achieved an overall profit margin of approximately 20%.
+- Technology contributed the largest share of revenue among the analyzed product categories.
+- Regional analysis highlighted differences in sales contribution across regions.
+- Monthly sales analysis revealed fluctuations in revenue over time.
 ## 👨‍💻 Author
 
 **Ram Sankar**
