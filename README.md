@@ -102,7 +102,6 @@ SQL was used to analyze:
 - Shipping performance
 
 ## 📷 Dashboard Preview
-
 ### Sales Overview
 ![Sales Dashboard](images/dashboard_screenshots/sales_trend.png)
 
