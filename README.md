@@ -103,8 +103,6 @@ SQL was used to analyze:
 
 ## 📷 Dashboard Preview
 
-## 📷 Dashboard Preview
-
 ### Sales Overview
 ![Sales Dashboard](images/dashboard_screenshots/sales_trend.png)
 
@@ -116,7 +114,6 @@ SQL was used to analyze:
 
 ### Regional Analysis
 ![Regional Analysis](images/dashboard_screenshots/regional_analysis.png)
-## 🎯 Business Objective
 
 ## 🔍 Key Business Insights
 
