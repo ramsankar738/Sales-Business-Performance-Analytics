@@ -102,7 +102,6 @@ SQL was used to analyze:
 - Shipping performance
 
 ## 📷 Dashboard Preview
-
 ### Sales Overview
 ![Sales Dashboard](images/dashboard_screenshots/sales_trend.png)
 
@@ -114,6 +113,7 @@ SQL was used to analyze:
 
 ### Regional Analysis
 ![Regional Analysis](images/dashboard_screenshots/regional_analysis.png)
+
 ## 🔍 Key Business Insights
 
 - Generated total revenue of ₹417.40M with a total profit of ₹84.36M.
