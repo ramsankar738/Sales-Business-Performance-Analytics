@@ -103,17 +103,16 @@ SQL was used to analyze:
 
 ## 📷 Dashboard Preview
 ### Sales Overview
-![Sales Dashboard](images/dashboard_screenshots/sales_trend.png)
+![Sales Dashboard](Sales-Business-Performance-Analytics/images/dashboard_screenshots/sales_trend.png)
 
 ### Monthly Sales Trend
-![Monthly Sales](images/dashboard_screenshots/monthly.png)
+![Monthly Sales](Sales-Business-Performance-Analytics/images/dashboard_screenshots/monthly.png)
 
 ### Category Analysis
-![Category Analysis](images/dashboard_screenshots/category_analysis.png)
+![Category Analysis](Sales-Business-Performance-Analytics/images/dashboard_screenshots/category_analysis.png)
 
 ### Regional Analysis
-![Regional Analysis](images/dashboard_screenshots/regional_analysis.png)
-
+![Regional Analysis](Sales-Business-Performance-Analytics/images/dashboard_screenshots/regional_analysis.png)
 ## 🔍 Key Business Insights
 
 - Generated total revenue of ₹417.40M with a total profit of ₹84.36M.
